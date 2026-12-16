@@ -1,0 +1,5 @@
+"""Пакет конвейерной обработки."""
+
+from .processor import Pipeline
+
+__all__ = ["Pipeline"]
